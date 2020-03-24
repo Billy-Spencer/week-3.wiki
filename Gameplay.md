@@ -36,9 +36,9 @@ Each player takes one turn each selecting 20 target coordinates.
 
 The opposing player must check the coordinates on their side of the board.
 
-If a targeted coordinate is covered by a ship, that ships square is **hit** and must call out **'hit'** and the player takes note on their **vertical board** with a **red peg** on the hit location.
+If a targeted coordinate is covered by a ship, that ships square is **hit** and that ships player must call out **'hit'** whilst the attacking player takes note on their **vertical board** with a **red peg** on the hit location.
 
-If a targeted coordinate is clear you must respond **'miss'** and the player takes note on their **vertical board** with a **white peg** on the attempted coordinate.
+If a targeted coordinate is clear the targeted player must respond **'miss'** whilst the attacking player takes note on their **vertical board** with a **white peg** on the missed coordinate.
 
 Making note of where the hits and misses are players must deduce the location of the enemies ships using tokens to mark hits and misses to plan your next move.
 
