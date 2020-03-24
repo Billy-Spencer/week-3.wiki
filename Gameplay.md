@@ -25,27 +25,26 @@ White and Red pegs for marking misses and hits respectively.
 
 Each player places 5 ships somewhere on their side of the **horizontal** grid board.
 
-The ships can only be placed vertically or horizontally matching up with the squares of the grid. 
-
-Diagonal placement is not allowed. 
+The ships can only be placed vertically, horizontally or diagonally matching up with the squares of the grid. 
 
 Ship must remain within the grid of the board.
 
 Ships may not overlap each other nor be placed on top of another.
+
 ## Playing
-Each player takes one turn each selecting a grid coordinate.
+Each player takes one turn each selecting 20 target coordinates.
 
-The opposing player must check the coordinate on their side of the board.
+The opposing player must check the coordinates on their side of the board.
 
-If the coordinate is covered by a ship, that ships square is **hit** and must call out **'hit'** and the player takes note on their **vertical board** with a **red peg** on the attempted location.
+If a targeted coordinate is covered by a ship, that ships square is **hit** and must call out **'hit'** and the player takes note on their **vertical board** with a **red peg** on the hit location.
 
-Ff the coordinate is clear you must respond **'miss'** and the player takes note on their **vertical board** with a **white peg** on the attempted coordinate.
+If a targeted coordinate is clear you must respond **'miss'** and the player takes note on their **vertical board** with a **white peg** on the attempted coordinate.
 
 Making note of where the hits and misses are players must deduce the location of the enemies ships using tokens to mark hits and misses to plan your next move.
 
 Once an individual ship has had all of its squares hit you must declare **'you sunk my battleship'**.
 
-Once a player has lost all of their ships, the game concludes and the survivor wins.
+Once a player has lost all of their ships, the game concludes and the survivor wins the game.
 
 
 
