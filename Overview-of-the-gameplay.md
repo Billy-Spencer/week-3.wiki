@@ -4,12 +4,17 @@ Battleships is a mathematical strategy game about deducing the location of your 
 
 ## Target Platform
 
-Our target platforms are...
+The target platforms for the 1987 release of battleships were:
+* ZX Spectrum, 
+* Commodore 64, 
+* Amstrad CPC, 
+* BBC Micro, 
+* Amiga
 
 ## Visual Style
 
-Our visual style will be...
+The visual style of the game in pixelated 2d graphics in a very simple style, due to technical limitations of the day
 
 ## Audio Style
 
-Our audio style will be...
+Similarly, the audio style is simple 8 bit music and sound effects, a few beep and boop tones and that's it.
