@@ -1,6 +1,5 @@
-# Gameplay
 ## Intro
-Battleships is a mathematical strategy game about deducing the location of your opponenets targets based on previous hits using a grid based coordinates system for targeting. 
+Battleships is a mathematical strategy game about deducing the location of your opponenets targets based on previous attacks using a grid based coordinates system for targeting. 
 ## Setup
 Each player receives 5 ship tokens to represent their navy.
 The 5 ships are:  
