@@ -9,12 +9,12 @@ The main menu presents a number of interactable game options available to the pl
 (Battleship – Commodore 64 – 1987: Main menu screen)
 
 
-**Ship Placement **
+**Ship Placement**
 Each player has their unique ship placements screen rendered for them to each interact with. Each player can select the individual ships on the left side of the screen and put them in a position on the right side of the screen using keyboard or joystick.
  https://www.myabandonware.com/media/screenshots/b/battleship-4ug/thumbs/battleship_3.png
 (Battleship – Commodore 64 – 1987: Ship placement screen)
 
-**Firing Placement **
+**Firing Placement**
 Each player has their unique ship firing selection screen rendered for them to each interact with. Each player can select the cell block to fire upon on the left side of the screen using keyboard or controller and view the player’s ships still left to hit on the right side of the screen.
  https://www.myabandonware.com/media/screenshots/b/battleship-4ug/thumbs/battleship_5.png
 (Battleship – Commodore 64 – 1987: Ship firing screen)
