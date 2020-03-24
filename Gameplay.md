@@ -3,7 +3,9 @@
 Battleships is a mathematical strategy game about deducing the location of your opponents targets based on previous attacks using a grid based coordinates system for targeting. 
 
 ## Setup
-Each player receives 5 ship tokens to represent their navy.
+Each player receives:
+
+5 ship tokens to represent their navy.
 
 The 5 ships are:  
 
@@ -13,9 +15,9 @@ The 5 ships are:
 * Submarine (3 Spaces)
 * Destroyer (2 Spaces)  
 
-And,
+and,
 
-White and Red pegs for marking misses and hits respectivley.
+White and Red pegs for marking misses and hits respectively.
 
 ## Rules
 
