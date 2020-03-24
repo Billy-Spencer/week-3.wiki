@@ -23,10 +23,15 @@ Ship must remain within the grid of the board.
 Ships may not overlap each other nor be placed on top of another.
 ## Playing
 Each player takes one turn each selecting a grid coordinate.
+
 The opposing player must check the coordinate on their side of the board.
-If the coordinate is covered by a ship, that ships square is hit and must call out 'hit', if the coordiate is clear you must respond 'miss'.
+
+If the coordinate is covered by a ship, that ships square is hit and must call out **'hit'**, if the coordiate is clear you must respond **'miss'**.
+
 Making note of where the hits and misses are players must deduce the location of the enemies ships.
-Once an individual ship has had all of its squares hit you must declare 'you sunk my battleship'.
+
+Once an individual ship has had all of its squares hit you must declare **'you sunk my battleship'**.
+
 Once a player has lost all of their ships, the game concludes and the survivor wins.
 
 
