@@ -5,6 +5,10 @@ Battleships is a mathematical strategy game about deducing the location of your 
 ## Setup
 Each player receives:
 
+A vertical grid for marking the opponents location.
+
+A horizontal grid for allocating your own ship locations.
+
 5 ship tokens to represent their navy.
 
 The 5 ships are:  
@@ -15,13 +19,11 @@ The 5 ships are:
 * Submarine (3 Spaces)
 * Destroyer (2 Spaces)  
 
-and,
-
 White and Red pegs for marking misses and hits respectively.
 
 ## Rules
 
-Each player places 5 ships somewhere on their side of the grid board.
+Each player places 5 ships somewhere on their side of the **horizontal** grid board.
 
 The ships can only be placed vertically or horizontally matching up with the squares of the grid. 
 
@@ -35,7 +37,9 @@ Each player takes one turn each selecting a grid coordinate.
 
 The opposing player must check the coordinate on their side of the board.
 
-If the coordinate is covered by a ship, that ships square is hit and must call out **'hit'** and the player takes note on their side with a **red peg**, if the coordinate is clear you must respond **'miss'** and the player takes note on their side with a **white peg**.
+If the coordinate is covered by a ship, that ships square is **hit** and must call out **'hit'** and the player takes note on their **vertical board** with a **red peg** on the attempted location.
+
+Ff the coordinate is clear you must respond **'miss'** and the player takes note on their **vertical board** with a **white peg** on the attempted coordinate.
 
 Making note of where the hits and misses are players must deduce the location of the enemies ships using tokens to mark hits and misses to plan your next move.
 
