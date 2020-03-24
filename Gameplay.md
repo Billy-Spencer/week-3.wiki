@@ -13,6 +13,10 @@ The 5 ships are:
 * Submarine (3 Spaces)
 * Destroyer (2 Spaces)  
 
+And,
+
+White and Red pegs for marking misses and hits respectivley.
+
 ## Rules
 
 Each player places 5 ships somewhere on their side of the grid board.
@@ -29,9 +33,9 @@ Each player takes one turn each selecting a grid coordinate.
 
 The opposing player must check the coordinate on their side of the board.
 
-If the coordinate is covered by a ship, that ships square is hit and must call out **'hit'**, if the coordinate is clear you must respond **'miss'**.
+If the coordinate is covered by a ship, that ships square is hit and must call out **'hit'** and the player takes note on their side with a **red peg**, if the coordinate is clear you must respond **'miss'** and the player takes note on their side with a **white peg**.
 
-Making note of where the hits and misses are players must deduce the location of the enemies ships.
+Making note of where the hits and misses are players must deduce the location of the enemies ships using tokens to mark hits and misses to plan your next move.
 
 Once an individual ship has had all of its squares hit you must declare **'you sunk my battleship'**.
 
