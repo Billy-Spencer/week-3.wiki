@@ -19,8 +19,9 @@ Each player has their unique ship firing selection screen rendered for them to e
  https://www.myabandonware.com/media/screenshots/b/battleship-4ug/thumbs/battleship_5.png
 (Battleship – Commodore 64 – 1987: Ship firing screen)
 
-**Firing Cutscenes**
+**Firing Cut-scenes**
 Once a player has chosen where to fire their weapon, an animation screen plays of a ship firing its cannon. This also confirms a hit or a miss, providing a representation of each each action depending on the outcome.
 https://www.myabandonware.com/media/screenshots/b/battleship-4ug/thumbs/battleship_6.png
+(Battleship – Commodore 64 – 1987: Ship firing cut-scene (A miss.)
 https://www.myabandonware.com/media/screenshots/b/battleship-4ug/thumbs/battleship_9.png
-(Battleship – Commodore 64 – 1987: Ship firing cutscene (A hit, and a miss.)
+(Battleship – Commodore 64 – 1987: Ship firing cut-scene (A hit.)
