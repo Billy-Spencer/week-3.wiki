@@ -9,7 +9,9 @@ The 5 ships are:
 * Cruiser (3 Spaces)
 * Submarine (3 Spaces)
 * Destroyer (2 Spaces)  
-##Rules
+
+## Rules
+
 Each player places 5 ships somewhere on their side of the grid board.
 
 The ships can only be placed vertically or horizontally matching up with the squares of the grid. 
