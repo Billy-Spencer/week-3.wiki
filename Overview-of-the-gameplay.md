@@ -1,6 +1,6 @@
 ## Overview of the gameplay
 
-Battleships is a mathematical strategy game about deducing the location of your opponents targets based on previous attacks using a grid based coordinates system for targeting.
+Battleships is a mathematical strategy game about deducing the location of your opponents ships based on previous attack attempts using a grid based coordinates system for targeting.
 
 ## Target Platform
 
