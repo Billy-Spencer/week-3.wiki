@@ -1,7 +1,7 @@
 **Splash Screen**
 A graphic element consisting of a window containing a stylized representation of the premise of the game. The splash screen indicates the program has loaded correctly and is ready to be interacted with. The player presses a key to proceed to the main menu screen.
 ![Splash Screen](https://www.myabandonware.com/media/screenshots/b/battleship-4ug/thumbs/battleship_1.png)
-(Battleship – Commodore 64 – 1987: Splash Screen)
+!(Battleship – Commodore 64 – 1987: Splash Screen)
 
 **Main Menu**
 The main menu presents a number of interactable game options available to the player. The player chooses from the available options via interactable joystick or keyboard to either start a game or change some of the options of the game. An arrow acts an indicator of the selected menu item.
