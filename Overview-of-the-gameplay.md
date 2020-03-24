@@ -17,4 +17,4 @@ The visual style of the game in pixelated 2d graphics in a very simple style, du
 
 ## Audio Style
 
-Similarly, the audio style is simple 8 bit music and sound effects, a few beep and boop tones and that's it.
+Similarly, the audio style is simple 8 bit music and sound effects, a few beep and boop tone, blast, destroy sound and victory music.
