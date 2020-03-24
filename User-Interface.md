@@ -18,3 +18,9 @@ Each player has their unique ship placements screen rendered for them to each in
 Each player has their unique ship firing selection screen rendered for them to each interact with. Each player can select the cell block to fire upon on the left side of the screen using keyboard or controller and view the player’s ships still left to hit on the right side of the screen.
  https://www.myabandonware.com/media/screenshots/b/battleship-4ug/thumbs/battleship_5.png
 (Battleship – Commodore 64 – 1987: Ship firing screen)
+
+**Firing Cutscenes**
+Once a player has chosen where to fire their weapon, an animation screen plays of a ship firing its cannon. This also confirms a hit or a miss, providing a representation of each each action depending on the outcome.
+https://www.myabandonware.com/media/screenshots/b/battleship-4ug/thumbs/battleship_6.png
+https://www.myabandonware.com/media/screenshots/b/battleship-4ug/thumbs/battleship_9.png
+(Battleship – Commodore 64 – 1987: Ship firing cutscene (A hit, and a miss.)
