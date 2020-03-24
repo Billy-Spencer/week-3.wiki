@@ -1,8 +1,12 @@
 ## Intro
-Battleships is a mathematical strategy game about deducing the location of your opponenets targets based on previous attacks using a grid based coordinates system for targeting. 
+
+Battleships is a mathematical strategy game about deducing the location of your opponents targets based on previous attacks using a grid based coordinates system for targeting. 
+
 ## Setup
 Each player receives 5 ship tokens to represent their navy.
+
 The 5 ships are:  
+
 * Carrier (5 spaces)
 * Battleship (4 Spaces)
 * Cruiser (3 Spaces)
@@ -25,7 +29,7 @@ Each player takes one turn each selecting a grid coordinate.
 
 The opposing player must check the coordinate on their side of the board.
 
-If the coordinate is covered by a ship, that ships square is hit and must call out **'hit'**, if the coordiate is clear you must respond **'miss'**.
+If the coordinate is covered by a ship, that ships square is hit and must call out **'hit'**, if the coordinate is clear you must respond **'miss'**.
 
 Making note of where the hits and misses are players must deduce the location of the enemies ships.
 
