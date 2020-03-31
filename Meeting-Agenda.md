@@ -16,6 +16,8 @@ team members?
 (D2) Which team member will create Toggl team project and invite
 other team members (using email addresses)?
 
+---> Eamon Maked a Toggl
+
 (D3) Which team member is responsible for adding the VB.Net code
 base to the project github?
 
