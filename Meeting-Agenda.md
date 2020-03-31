@@ -1,8 +1,12 @@
-Date/Location: 31/3/2020 
+Date/Location: 31/3/2020
+ 
 Time: 2:30pm - 4:30pm
+
 Location: Online
+
 Attendant: Matt Smith, Billy Spencer,Eamon Kearney, Nguyen Hoai Kien trung
-Decisions Needed
+
+**Decisions Needed**
 ================
 (D1) Which team member will create Trello board and invite other
 team members?
