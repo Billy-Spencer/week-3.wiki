@@ -10,7 +10,8 @@ Attendant: Matt Smith, Billy Spencer,Eamon Kearney, Nguyen Hoai Kien trung
 ================
 (D1) Which team member will create Trello board and invite other
 team members?
-Nguyen Hoai Kien Trung created Trello board and invite every team member
+
+--->Nguyen Hoai Kien Trung created Trello board and invite every team member
 
 (D2) Which team member will create Toggl team project and invite
 other team members (using email addresses)?
